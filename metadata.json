@@ -1,0 +1,6 @@
+{
+  "name": "Level 21: Game in a Game",
+  "description": "Trapped inside an arcade cabinet, survive the glowing lights, blinking lasers, crawl-space chases, and hideable bar ambushes from START to END.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
